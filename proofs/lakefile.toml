@@ -1,0 +1,6 @@
+name = "TileLayout"
+version = "0.1.0"
+defaultTargets = ["TileLayout"]
+
+[[lean_lib]]
+name = "TileLayout"
